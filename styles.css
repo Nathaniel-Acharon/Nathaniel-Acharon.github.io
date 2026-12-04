@@ -94,6 +94,10 @@ main{
   margin-left: 30px;
 }
 
+.nav-list{
+  position: fixed;
+}
+
 .navi{
   color: white;
   margin-left: -5px;
