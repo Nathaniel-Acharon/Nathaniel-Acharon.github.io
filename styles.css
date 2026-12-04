@@ -1,0 +1,145 @@
+@import url('https://googleapis.com');
+
+.portfolio {
+  display: grid;
+  grid-template-columns: 12rem minmax(0, 1fr);
+  margin: 0;
+  font: 1rem/1.5 system-ui, sans-serif;
+  color: #444444;
+  background-color: #1f1f1f;
+}
+
+h1, h2{
+  font-family: 'JetBrains Mono', monospace;
+  font-optical-sizing: auto;
+}
+
+p{
+  color: white;
+  font-family: 'JetBrains Mono', monospace;
+  font-optical-sizing:auto;
+}
+
+a{
+  text-decoration: none;
+  font-family: 'JetBrains Mono', monospace;
+  font-optical-sizing:auto;
+}
+
+.profile-image{
+  width: 168px;
+  height: auto;
+  border-radius: 50%;
+  border: 5px solid black;
+  flex-shrink: 0;
+}
+
+.home-section{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+}
+
+.Trash-Eternal{
+  width: 300px;
+  height: auto;
+  border: 3px solid;
+  border-radius: 10px;
+}
+
+.project{
+  width: 500px;
+  background-color:#171717;
+  border: 3px solid;
+  border-radius: 20px;
+  align-content: center;
+  transition: transform 0.3s ease-out;
+}
+
+.project:hover{
+  transition: 0.5s ease;
+  transform: scale(1.01);
+}
+
+.cert{
+  border: 3px solid;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  transition: transform 0.3s ease-out;
+}
+
+.cert:hover{
+  transition: 0.5s ease;
+  transform: scale(1.01);
+}
+
+.cert > p, a{
+  margin-left: 30px;
+}
+
+.cert > a{
+  color: white;
+}
+
+main{
+  width: 70%;
+  margin-left: 30px;
+}
+
+.navi{
+  color: white;
+  margin-left: -5px;
+  margin-right: 5px;
+  transition: transform 0.3s ease-out;
+}
+
+.navi:hover{
+  transition: 0.5s ease;
+  transform: scale(1.01);
+}
+
+nav, main {
+  padding: 1.25rem;
+  overflow-wrap: anywhere;
+}
+
+nav {
+  background: #171717;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 0.65rem 0;
+  color: #2e2e2e;
+}
+
+/* Tablet: move the menu above the content. */
+@media (max-width: 56rem) {
+  .portfolio {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+  }
+}
+
+/* Phone: leave more room for content. */
+@media (max-width: 36rem) {
+  nav, main {
+    padding: 0.75rem;
+  }
+}
+
+html{
+  scroll-behavior: smooth;
+}
