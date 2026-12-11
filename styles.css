@@ -64,10 +64,14 @@ a{
   transition: transform 0.3s ease-out;
 }
 
+.proj-main-header{
+  border: 2px solid #2e2e2e;
+}
+
 .project:hover{
   transition: 0.5s ease;
   transform: scale(1.01);
-  box-shadow: 0px 6px 18px white;
+  box-shadow: 0px 6px 18px gray;
 }
 
 .certificates{
@@ -81,13 +85,18 @@ a{
   border: 3px solid;
   margin-bottom: 20px;
   border-radius: 20px;
+  padding: 10px;
   transition: transform 0.3s ease-out;
+}
+
+.cert-main-header{
+  border: 2px solid;
 }
 
 .cert:hover{
   transition: 0.5s ease;
   transform: scale(1.01);
-  box-shadow: 0px 6px 18px white;
+  box-shadow: 0px 6px 18px gray;
 }
 
 .cert > p, a{
