@@ -1,5 +1,6 @@
 @import url('https://googleapis.com');
 
+/*Whole Portfolio*/
 .portfolio {
   display: grid;
   grid-template-columns: 12rem minmax(0, 1fr);
@@ -26,6 +27,26 @@ a{
   font-optical-sizing:auto;
 }
 
+/*Home*/
+#home{
+  display: flex;
+  flex-direction: column;
+  background-color:#171717;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.home-container{
+  display: flex;
+  gap: 12px;
+  align-items: start;
+}
+
+.prof-main-header{
+  color: #00db00;
+  border-bottom: 2px solid #353535;
+}
+
 .profile-image{
   width: 170px;
   height: auto;
@@ -33,26 +54,24 @@ a{
   border: 5px solid rgb(31, 31, 31);
   flex-shrink: 0;
   object-fit: cover;
-  margin-top: 20px;
-}
-
-.home-section{
-  display: grid;
-  grid-template-columns: auto minmax(0,1fr);
-  gap: 12px;
-  align-items: start;
-  padding-left: 30px;
 }
 
 .home-content{
   padding-left: 30px;
 }
 
+/*Projects*/
 .Trash-Eternal{
   width: 300px;
   height: auto;
   border: 3px solid;
   border-radius: 10px;
+}
+
+#projects{
+  padding: 20px;
+  background-color: #171717;
+  border-radius: 20px;
 }
 
 .project {
@@ -70,19 +89,22 @@ a{
 
 .proj-main-header{
   color: #46afff;
-  border-top: 2px solid #353535;
-  padding-top: 5px;
+  border-bottom: 2px solid #353535;
 }
 
 .project:hover{
-  transition: 0.5s ease;
+  transition: 0.3s ease;
   transform: scale(1.01);
   box-shadow: 0px 6px 18px gray;
 }
 
+/*Certfications*/
 #certifications{
+  padding: 20px;
   display: flex;
   flex-direction: column;
+  background-color: #171717;
+  border-radius: 20px;
 }
 
 .certificates{
@@ -92,6 +114,9 @@ a{
 }
 
 .cert{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
   width: 300px;
   border: 3px solid;
   margin-bottom: 20px;
@@ -100,10 +125,20 @@ a{
   transition: transform 0.3s ease-out;
 }
 
+.cert img{
+  width: 100%;
+  height: auto;
+  object-position: top;
+}
+
 .cert-main-header{
   color:#ff751f;
-  border-top: 2px solid #353535;
-  padding-top: 5px;
+  border-bottom: 2px solid #353535;
+}
+
+.cert-name{
+  font-size: 17px;
+  font-weight: 700;
 }
 
 .cert:hover{
@@ -114,13 +149,15 @@ a{
 }
 
 .cert > p, a{
-  margin-left: 30px;
+  margin-left: 10px;
+  margin-right: 10px;
 }
 
 .cert > a{
   color: white;
 }
 
+/*Others for now*/
 main{
   width: 70%;
   margin-left: 30px;
