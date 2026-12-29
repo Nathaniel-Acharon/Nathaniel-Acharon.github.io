@@ -27,10 +27,10 @@ a{
 }
 
 .profile-image{
-  width: 168px;
+  width: 170px;
   height: auto;
   border-radius: 50%;
-  border: 5px solid black;
+  border: 5px solid rgb(31, 31, 31);
   flex-shrink: 0;
   object-fit: cover;
   margin-top: 20px;
@@ -64,14 +64,25 @@ a{
   transition: transform 0.3s ease-out;
 }
 
+.trash-eternal-p {
+  margin: 20px;
+}
+
 .proj-main-header{
-  border: 2px solid #2e2e2e;
+  color: #46afff;
+  border-top: 2px solid #353535;
+  padding-top: 5px;
 }
 
 .project:hover{
   transition: 0.5s ease;
   transform: scale(1.01);
   box-shadow: 0px 6px 18px gray;
+}
+
+#certifications{
+  display: flex;
+  flex-direction: column;
 }
 
 .certificates{
@@ -90,12 +101,14 @@ a{
 }
 
 .cert-main-header{
-  border: 2px solid;
+  color:#ff751f;
+  border-top: 2px solid #353535;
+  padding-top: 5px;
 }
 
 .cert:hover{
   transition: 0.5s ease;
-  transform: scale(1.01);
+  transform: scale(1.03);
   box-shadow: 0px 6px 18px gray;
   transition: transform 0.3s ease-out;
 }
@@ -130,7 +143,8 @@ main{
 
 .navi:hover{
   transition: 0.5s ease;
-  transform: scale(1.01);
+  transform: scale(1.03);
+  background-color: #5E5E5E;
 }
 
 nav, main {
